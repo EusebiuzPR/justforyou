@@ -3,10 +3,17 @@
     box-sizing: border-box;
 }
 
+html,
 body {
-    margin: 0 auto;
+    margin: 0;
     width: 100%;
     min-height: 100vh;
+}
+
+body {
+
+    min-height: 100vh;
+    min-height: 100dvh;
 
     background-image: url(images.jpeg);
     background-size: cover;
